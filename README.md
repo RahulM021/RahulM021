@@ -24,6 +24,8 @@ I build Angular apps for retail planning and I'm growing into full-stack develop
 | Project | What it is | Stack | Status |
 |---|---|---|---|
 | **[rahul-portfolio](https://github.com/RahulM021/rahul-portfolio)** | My portfolio site. Standalone Angular components, signals and unit tests, with all content in one typed data file. · [Live](https://rahul-portfolio-phi-ten.vercel.app/) | Angular, TypeScript, SCSS, Vitest | ✅ Live |
+| **Bilkul (GST billing)** | GST billing for small Indian businesses. CGST, SGST and IGST worked out automatically, UPI payment QR codes, PDF invoices and GST reports. Installable, offline-first, and all data stays on the device. · [Live](https://bilkul-five.vercel.app) | JavaScript, IndexedDB, PWA | ✅ Live |
+| **Kharcha (expense tracker)** | A local-first expense tracker with monthly insights, categories, undoable edits, and PDF and CSV statements. Works offline, installs on phone and desktop, with no sign-up. · [Live](https://kharcha-lemon-nine.vercel.app) | React, TypeScript, Vite, IndexedDB, PWA | ✅ Live |
 | **[leetcode](https://github.com/RahulM021/leetcode)** | My solutions to data structures and algorithms problems, kept as regular practice. | C++ | 🔁 Ongoing |
 | **Full-stack project** | An Angular app backed by its own Node.js + Express API and a database. | Angular, Node.js, Express, SQL | 🛠️ Building |
 
